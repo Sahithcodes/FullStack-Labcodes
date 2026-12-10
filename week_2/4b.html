@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+</head>
+<body style="background-color: #eaf2f8;">
+
+    <h1 align="center" style="color: darkblue;">
+        Student Registration Form
+    </h1>
+
+    <form method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend><b>Basic Details</b></legend>
+
+            <table cellpadding="10">
+
+                <tr>
+                    <td><label for="name">Student Name:</label></td>
+                    <td>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your name"
+                               required aria-required="true">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="email">Email Address:</label></td>
+                    <td>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your email"
+                               required aria-required="true">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="password">Create Password:</label></td>
+                    <td>
+                        <input type="password" id="password"
+                               name="password" minlength="6"
+                               required aria-required="true">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="confirm">Re-enter Password:</label></td>
+                    <td>
+                        <input type="password" id="confirm"
+                               name="confirm" minlength="6"
+                               required aria-required="true">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="dob">Birth Date:</label></td>
+                    <td>
+                        <input type="date" id="dob" name="dob"
+                               required aria-required="true">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <input type="radio" id="male" name="gender"
+                               value="Male" required>
+                        <label for="male">Male</label>
+
+                        <input type="radio" id="female" name="gender"
+                               value="Female">
+                        <label for="female">Female</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="country">Select Country:</label></td>
+                    <td>
+                        <select id="country" name="country" required>
+                            <option value="">Choose Country</option>
+                            <option value="India">India</option>
+                            <option value="USA">USA</option>
+                            <option value="UK">UK</option>
+                            <option value="Australia">Australia</option>
+                        </select>
+                    </td>
+                </tr>
+
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Education and Skills</b></legend>
+
+            <table cellpadding="10">
+
+                <tr>
+                    <td>Technical Skills:</td>
+                    <td>
+                        <input type="checkbox" id="c"
+                               name="skills" value="C">
+                        <label for="c">C</label>
+
+                        <input type="checkbox" id="java"
+                               name="skills" value="Java">
+                        <label for="java">Java</label>
+
+                        <input type="checkbox" id="python"
+                               name="skills" value="Python">
+                        <label for="python">Python</label>
+
+                        <input type="checkbox" id="html"
+                               name="skills" value="HTML">
+                        <label for="html">HTML</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="photo">Upload Photo:</label></td>
+                    <td>
+                        <input type="file" id="photo" name="photo"
+                               accept="image/*">
+                    </td>
+                </tr>
+
+            </table>
+        </fieldset>
+
+        <br>
+
+        <div align="center">
+            <input type="submit" value="Submit Registration">
+            <input type="reset" value="Clear Form">
+        </div>
+
+    </form>
+
+</body>
+</html>
