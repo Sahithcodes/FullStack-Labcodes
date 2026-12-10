@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Lists</title>
+</head>
+<body>
+
+  <h1>How Lists Work in HTML</h1>
+
+  <!-- 1. ORDERED LIST -->
+  <h2>1. Ordered List</h2>
+  <p>Uses &lt;ol&gt; and each item goes inside &lt;li&gt;. Browser numbers it automatically.</p>
+  <ol>
+    <li>Wake up way later than planned</li>
+    <li>Drink tea that has gone cold</li>
+    <li>Finally start the assignment</li>
+  </ol>
+
+  <!-- 2. UNORDERED LIST -->
+  <h2>2. Unordered List</h2>
+  <p>Uses &lt;ul&gt;. No numbers, just bullets, so order doesn't matter.</p>
+  <ul>
+    <li>A broken umbrella from last monsoon</li>
+    <li>Three pens, only one works</li>
+    <li>Headphones with tangled wires</li>
+  </ul>
+
+  <!-- 3. NESTED LIST -->
+  <h2>3. Nested List</h2>
+  <p>A list placed inside an &lt;li&gt; of another list.</p>
+  <ul>
+    <li>Things in my bag
+      <ul>
+        <li>Notebook with no pages left</li>
+        <li>Lunch box that smells like pickle</li>
+      </ul>
+    </li>
+    <li>Things on my desk
+      <ul>
+        <li>Lamp that flickers sometimes</li>
+        <li>Mouse pad with a coffee stain</li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- 4. ORDERED LIST INSIDE AN UNORDERED LIST -->
+  <h2>4. Ordered List Inside an Unordered List</h2>
+  <p>The main list uses bullets but the sub steps are numbered because the order matters inside them.</p>
+  <ul>
+    <li>Making maggi at midnight
+      <ol>
+        <li>Boil water in the steel pan</li>
+        <li>Drop the noodles in</li>
+        <li>Eat it straight from the pan</li>
+      </ol>
+    </li>
+    <li>Fixing a bug
+      <ol>
+        <li>Panic</li>
+        <li>Search the error message</li>
+        <li>Realise it was a missing semicolon</li>
+      </ol>
+    </li>
+  </ul>
+
+  <!-- 5. DEFINITION / DESCRIPTION LIST -->
+  <h2>5. Definition (Description) List</h2>
+  <p>Uses &lt;dl&gt;, with &lt;dt&gt; for the term and &lt;dd&gt; for its description.</p>
+  <dl>
+    <dt>Deadline</dt>
+    <dd>A date that everyone ignores until the night before.</dd>
+
+    <dt>Canteen</dt>
+    <dd>Place where the queue is always longer than the break time.</dd>
+
+    <dt>Backup</dt>
+    <dd>The file you didn't make, right before the laptop crashed.</dd>
+  </dl>
+
+</body>
+</html>
