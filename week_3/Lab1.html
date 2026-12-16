@@ -1,0 +1,84 @@
+<html>
+
+<head>
+    <title>CSS Selectors & Basic Styling</title>
+    <link rel="stylesheet" href="lab1.css">
+</head>
+<style>
+    p {
+        color: aqua
+    }
+
+    #divide {
+        background-color: black;
+    }
+
+    .first {
+        color: gray;
+        text-decoration: line-through;
+    }
+
+    .second {
+        color: red;
+        font-weight: bold;
+    }
+
+    .third {
+        color: blue;
+    }
+
+    a[href*="http"] {
+        color: red;
+        text-decoration: underline;
+    }
+
+    a:hover {
+        background-color: chartreuse;
+        color: white;
+        cursor: pointer;
+    }
+
+    p::first-letter {
+        color: red;
+        font-size: 35px;
+        font-weight: bold;
+    }
+
+    li:nth-child(even) {
+        background-color: brown;
+    }
+
+    h2::before {
+        content: "★ ";
+        color: orange;
+        font-size: 25px;
+    }
+
+    h2 {
+        color: blue;
+    }
+</style>
+
+<body>
+    <h1>Main heading </h1>
+    <a href="Lab0.html">Click here to enter into Lab0</a>
+
+    <p>This is the main para for the working of the css selectors and the basic styling using the id and inline,
+        internal and the external css</p>
+    <ol>
+        <li class="first">This is the first line </li>
+        <li class="second">This is the second line </li>
+        <li class="third">This is the third line</li>
+        <li>This is the fourth line</li>
+        <li>This is the fifth line </li>
+        <li>This is the sixth line</li>
+    </ol>
+    <h2>Side heading</h2>
+    <div id="divide">
+        <p>Create an HTML page with headings, paragraphs, lists </p>
+        <p>Use element selectors to color</p>
+        <a href="https://www.google.com/">Click here to enter into google</a>
+    </div>
+</body>
+
+</html>
