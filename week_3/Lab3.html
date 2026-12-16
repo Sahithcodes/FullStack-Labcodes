@@ -1,0 +1,121 @@
+<html>
+
+<head>
+    <title>Advanced Positioning & Float</title>
+</head>
+<style>
+    .box {
+        width: 180px;
+        height: 70px;
+        padding: 10px;
+        margin: 15px;
+        border: 2px solid black;
+    }
+
+    /* Default positioning */
+    .static {
+        position: static;
+        background-color: lightblue;
+    }
+
+    /* Relative positioning */
+    .relative1 {
+        position: relative;
+        top: 20px;
+        left: 30px;
+        background-color: lightgreen;
+    }
+
+    .relative2 {
+        position: relative;
+        top: 10px;
+        left: 50px;
+        background-color: lightpink;
+    }
+
+    .left-image {
+        float: left;
+        width: 150px;
+        height: 150px;
+        margin-right: 15px;
+        margin-bottom: 10px;
+        border: 2px solid green;
+    }
+
+    .container {
+        position: relative;
+        width: 100%;
+        min-height: 300px;
+        background-color: #f2f2f2;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 200px;
+        height: 100%;
+        background-color: lightblue;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    /* Fluid content area */
+    .content {
+        margin-left: 200px;
+        padding: 20px;
+        background-color: lightyellow;
+        min-height: 300px;
+    }
+    h1{
+        background-color: aquamarine;
+        position: fixed;
+    }
+</style>
+
+<body>
+    <h1>Advanced Positioning & Float</h1>
+    <h2>CSS Position Demonstration</h2>
+
+    <div class="box static">Static Box</div>
+
+    <div class="box relative1">Relative Box 1</div>
+
+    <div class="box static">Static Box 2</div>
+
+    <div class="box relative2">Relative Box 2</div>
+
+    <h2>Image Floating Example</h2>
+
+    <img src="Images/image2.jpg" class="left-image" alt="Flower">
+
+    <p>
+        The umbrella is flying in the air by showing its uniqueness
+    </p>
+    <div class="container">
+
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h2>Main Content</h2>
+            <p>
+                This is the main content area.
+                It occupies the remaining available width
+                beside the sidebar.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
