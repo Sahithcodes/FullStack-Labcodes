@@ -1,0 +1,57 @@
+<html>
+
+<head>
+    <title>Navigation Bar & Responsive Media Queries</title>
+</head>
+<style>
+    /* Remove bullets and default spacing */
+    .navbar {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        background-color:aquamarine;
+    }
+
+    /* Display menu items horizontally */
+    .navbar li {
+        display: inline-block;
+    }
+
+    /* Style navigation links */
+    .navbar li a {
+        display: block;
+        color:rgb(0, 0, 0);
+        text-decoration: none;
+        padding: 15px 20px;
+    }
+
+    /* Hover effect */
+    .navbar li a:hover {
+        background-color: #555;
+    }
+
+    /* Responsive design for screens 600px or less */
+    @media (max-width: 600px) {
+        .navbar li {
+            display: block;
+        }
+    }
+</style>
+
+<body>
+    <nav>
+        <ul class="navbar">
+            <li><a href="Lab0.html">Home</a></li>
+            <li><a href="Lab1.html">About</a></li>
+            <li><a href="Lab2.html">Services</a></li>
+            <li><a href="Lab3.html">Contact</a></li>
+        </ul>
+    </nav>
+    <section>
+        <p style="color: tomato;" >This is the one of the paragraph i am writing to demonstrate the working of the internal css using a link and a image</p>
+        <a href="https://www.google.com/">Google.com</a>
+        </section>
+        <img src="Images/image1.jpg">
+</body>
+
+</html>
