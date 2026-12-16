@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Layouts with Floats, Flexbox and Grid</title>
+</head>
+<style>
+    body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #555;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.cont {
+    padding: 20px;
+}
+
+.content {
+    float: left;
+    width: 70%;
+    background-color: lightblue;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.sidebar {
+    float: right;
+    width: 28%;
+    background-color: lightyellow;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.clearfix {
+    clear: both;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+<body>
+
+    <header>
+        <h1>This is a sample Blog</h1>
+    </header>
+
+    <nav>
+        <a href="Lab0.html">Home</a>
+        <a href="Lab1.html">About</a>
+        <a href="Lab2.html">Blog</a>
+        <a href="Lab4.html">Contact</a>
+    </nav>
+
+    <div class="cont">
+
+        <main class="content">
+            <h2>Welcome to My Blog</h2>
+            <p>
+                This is the main content area of the blog.
+                Here we can publish articles, news and updates.
+            </p>
+
+            <h2>Latest Article</h2>
+            <p>
+                I used css,html to make this page so kindly look into this page
+            </p>
+        </main>
+
+        <aside class="sidebar">
+            <h3>Sidebar</h3>
+            <ul>
+                <li>Recent Posts</li>
+                <li>Categories</li>
+                <li>Archives</li>
+            </ul>
+        </aside>
+
+        <div class="clearfix"></div>
+
+    </div>
+
+    <footer>
+        <p>@ Copyright 2026 My Simple Blog</p>
+    </footer>
+
+</body>
+</html>
