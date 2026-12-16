@@ -1,0 +1,48 @@
+<html>
+
+<head>
+    <title>CSS Transitions & Animations</title>
+</head>
+<style>
+    .btn {
+        background-color: rgb(0, 225, 255);
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 5px;
+        transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+        background-color: green;
+    }
+
+    .box {
+        width: 80px;
+        height: 80px;
+        background-color: red;
+        margin: 30px;
+        animation: rotate 1s linear infinite;
+    }
+
+    @keyframes rotate {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+</style>
+
+<body>
+
+    <h2>CSS Transition Example</h2>
+    <button class="btn">Hover around the button</button>
+
+    <h2>CSS Animation Example</h2>
+    <div class="box"></div>
+</body>
+
+</html>
